@@ -1,0 +1,30 @@
+# @package _global_
+defaults:
+  - star_easy_bd3_block_diffusion
+
+prompt_size: 28
+target_size: 12
+block_size: 4
+
+per_device_batch_size: 1
+global_batch_size: 1
+per_device_val_batch_size: 1
+
+num_dataloader_workers: 0
+num_dataset_workers: 0
+dataloader_prefetch_factor: null
+dataloader_pin_memory: false
+trainer:
+  accelerator: cuda
+  devices: 1
+  strategy: auto
+
+eval:
+  split: test
+  #ckpt_path: /Users/ramcharanjagalamari/Desktop/papers/XLLM-git-repo/New_block_diffusion_version/44-35000.ckpt
+  ckpt_path:  /Users/ramcharanjagalamari/Desktop/papers/XLLM-git-repo/New_block_diffusion_version/unity_perfect_copy/Final_one_to_try/bs4_eps_clipping/bs_4_clipping_star_easy/best.ckpt
+  
+  max_steps: 4
+  max_length: 40
+  sampling_method: sample_top_k
+  top: 1
