@@ -1,0 +1,9 @@
+logs/
+wandb/
+__pycache__/
+*.pyc
+*.ckpt
+data/
+.DS_Store
+slurm-*.out
+bs4_star_medium_fullwindow_wd0p20/
